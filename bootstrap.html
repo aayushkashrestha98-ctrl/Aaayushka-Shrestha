@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap | M Aayuska Shrestha ePortfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--teal" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--amber" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">
+          <span class="brand-name">M Aayuska Shrestha</span>
+          <span class="brand-role">Junior full stack developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html" aria-current="page">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-pill-tag" href="index.html#modules">
+          <span class="status-dot" aria-hidden="true"></span>
+          All Modules
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile portfolio sections">
+      <a href="index.html">Home <span>00</span></a>
+      <a href="fullstack.html">Full stack development <span>01</span></a>
+      <a href="html.html">HTML <span>02</span></a>
+      <a href="css.html">CSS <span>03</span></a>
+      <a href="bootstrap.html" aria-current="page">Bootstrap <span>04</span></a>
+      <a href="javascript.html">JavaScript <span>05</span></a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <header class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Bootstrap</span>
+          </nav>
+          <div class="page-hero-top">
+            <span class="module-badge">Module 04 // Component Framework</span>
+          </div>
+          <h1>Bootstrap Framework</h1>
+          <p class="lead">
+            Bootstrap is a CSS and JavaScript framework with ready-made, responsive components. It saves time because the grid, spacing and components are already tested on many screen sizes. The demo below is loaded in an isolated frame so Bootstrap does not change the rest of my portfolio.
+          </p>
+        </div>
+
+        <aside class="hero-specs" aria-label="Module concepts">
+          <span class="hero-specs-title">Key Concepts</span>
+          <ul>
+            <li>Bootstrap 5.3.3 Grid Breakpoints</li>
+            <li>Collapsible Responsive Navbar</li>
+            <li>Card, Badge &amp; Alert Utilities</li>
+            <li>Zero-JS Modal Data Attributes</li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <div class="container content-stack">
+      <section class="demo" data-reveal aria-labelledby="bs-demo-heading">
+        <div class="demo-header">
+          <h2 id="bs-demo-heading">Live demo: resize the window or test preset viewports</h2>
+          <a class="btn-secondary btn-sm" href="bootstrap-demo.html" target="_blank" rel="noopener">Open in new tab &nearr;</a>
+        </div>
+
+        <div class="browser-frame">
+          <div class="browser-toolbar">
+            <div class="browser-left">
+              <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="browser-url">bootstrap-demo.html</span>
+            </div>
+            <div class="viewport-btns" role="group" aria-label="Preview viewport size">
+              <button class="viewport-btn is-active" type="button" data-width="100%">Desktop</button>
+              <button class="viewport-btn" type="button" data-width="768px">Tablet (768px)</button>
+              <button class="viewport-btn" type="button" data-width="375px">Mobile (375px)</button>
+            </div>
+          </div>
+          <div class="iframe-stage">
+            <iframe id="bs-frame" src="bootstrap-demo.html" title="Bootstrap demo"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass-card info-panel" data-reveal>
+        <h2>How the example works</h2>
+        <ul class="feature-list">
+          <li><strong>Setup:</strong> one <code>link</code> to the Bootstrap CSS and one <code>script</code> for the JavaScript bundle (needed for the navbar toggle and modal).</li>
+          <li><strong>Navbar:</strong> <code>navbar navbar-expand-md</code> shows a full menu on medium screens and above, and a hamburger button below.</li>
+          <li><strong>Grid:</strong> <code>container</code> &gt; <code>row</code> &gt; <code>col-12 col-md-6 col-lg-4</code>. Each card takes the full width on phones, half on tablets and a third on desktops.</li>
+          <li><strong>Components:</strong> <code>card</code>, <code>btn btn-primary</code>, <code>badge</code> and <code>alert</code> are styled just by adding classes.</li>
+          <li><strong>Modal:</strong> <code>data-bs-toggle="modal"</code> and <code>data-bs-target</code> open the dialog without any JavaScript written by me.</li>
+          <li><strong>Utilities:</strong> <code>py-4</code>, <code>mb-2</code>, <code>g-3</code> and <code>ms-auto</code> control spacing and alignment.</li>
+        </ul>
+      </section>
+
+      <section class="note" data-reveal>
+        <h2 style="font-size: 1.25rem; margin-bottom: 10px;">Bootstrap vs plain CSS</h2>
+        <p>
+          Bootstrap is faster for prototypes and consistent interfaces. The trade-off is that sites can look alike and the CSS file is larger, so for a unique design I would write custom CSS on top of it.
+        </p>
+      </section>
+
+      <nav class="page-pager" aria-label="Module navigation">
+        <a class="glass-card glass-card--interactive pager-link" href="css.html">
+          <span class="pager-dir">&larr; Previous</span>
+          <span class="pager-title">CSS Variables, Flexbox &amp; Grid</span>
+        </a>
+        <a class="glass-card glass-card--interactive pager-link pager-link--next" href="javascript.html">
+          <span class="pager-dir">Next &rarr;</span>
+          <span class="pager-title">JavaScript DOM &amp; To-Do App</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-meta">BSc IT, University of Sunderland. CET 140 Specialist Project ePortfolio — M Aayuska Shrestha.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="javascript.html">JavaScript</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const frame = document.getElementById("bs-frame");
+    document.querySelectorAll(".viewport-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        frame.style.width = btn.dataset.width;
+        document.querySelectorAll(".viewport-btn").forEach((b) => b.classList.toggle("is-active", b === btn));
+      });
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS | M Aayuska Shrestha ePortfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .gap-top { margin-top: 26px; }
+    .cd { --c1: #0f766e; --c2: #b45309; --gap: 12px; }
+    .cd .demo-subtitle { font-size: 0.95rem; color: var(--text-secondary); margin: 0 0 12px; }
+    .cd .row {
+      display: flex;
+      gap: var(--gap);
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .cd .box {
+      flex: 1 1 120px;
+      padding: 18px 16px;
+      color: #ffffff;
+      background: var(--c1);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+      border-radius: 10px;
+      text-align: center;
+      font-weight: 600;
+      cursor: default;
+      transition: transform 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+    }
+    .cd .box:hover {
+      background: var(--c2);
+      border-color: rgba(245, 158, 11, 0.55);
+      transform: translateY(-4px);
+    }
+    .cd .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--gap);
+      margin-top: 14px;
+    }
+    .cd .grid div {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      color: #e2e8f0;
+      padding: 20px 14px;
+      text-align: center;
+      border-radius: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+    }
+    .cd .grid .wide {
+      grid-column: span 2;
+      background: rgba(45, 212, 191, 0.16);
+      border-color: rgba(45, 212, 191, 0.45);
+      color: #99f6e4;
+      font-weight: 600;
+    }
+    @media (max-width: 600px) {
+      .cd .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--teal" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--amber" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">
+          <span class="brand-name">M Aayuska Shrestha</span>
+          <span class="brand-role">Junior full stack developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html" aria-current="page">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-pill-tag" href="index.html#modules">
+          <span class="status-dot" aria-hidden="true"></span>
+          All Modules
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile portfolio sections">
+      <a href="index.html">Home <span>00</span></a>
+      <a href="fullstack.html">Full stack development <span>01</span></a>
+      <a href="html.html">HTML <span>02</span></a>
+      <a href="css.html" aria-current="page">CSS <span>03</span></a>
+      <a href="bootstrap.html">Bootstrap <span>04</span></a>
+      <a href="javascript.html">JavaScript <span>05</span></a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <header class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>CSS</span>
+          </nav>
+          <div class="page-hero-top">
+            <span class="module-badge">Module 03 // Styling &amp; Layout Systems</span>
+          </div>
+          <h1>CSS</h1>
+          <p class="lead">
+            CSS controls how HTML looks and how it adapts to different screens. This page demonstrates custom properties, flexbox, grid, transitions and a media query.
+          </p>
+        </div>
+
+        <aside class="hero-specs" aria-label="Module concepts">
+          <span class="hero-specs-title">Key Concepts</span>
+          <ul>
+            <li>Scoped Custom Properties (<code>--c1</code>, <code>--gap</code>)</li>
+            <li>Wrapping Flexbox Alignment</li>
+            <li>4-Column Grid &amp; <code>span 2</code></li>
+            <li>Responsive <code>@media</code> Breakpoints</li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <div class="container content-stack">
+      <section class="demo cd" data-reveal aria-labelledby="css-demo-heading">
+        <div class="demo-header">
+          <h2 id="css-demo-heading">Interactive layout sandbox</h2>
+          <span class="demo-tag">Flexbox &amp; Grid</span>
+        </div>
+
+        <h3 class="demo-subtitle">Flexbox: hover the boxes</h3>
+        <div class="row">
+          <div class="box">One</div>
+          <div class="box">Two</div>
+          <div class="box">Three</div>
+        </div>
+
+        <h3 class="demo-subtitle gap-top">Grid: resize the window below 600px</h3>
+        <div class="grid">
+          <div>A</div>
+          <div class="wide">B (spans 2 columns)</div>
+          <div>C</div>
+          <div>D</div>
+          <div>E</div>
+          <div>F</div>
+          <div>G</div>
+        </div>
+      </section>
+
+      <section class="glass-card info-panel" data-reveal>
+        <h2>How the example works</h2>
+        <ul class="feature-list">
+          <li><strong>Custom properties:</strong> <code>--c1</code>, <code>--c2</code> and <code>--gap</code> are set once on <code>.cd</code> and reused with <code>var()</code>. Changing one value updates every box.</li>
+          <li><strong>Flexbox:</strong> <code>display: flex</code> lays items in a row. <code>flex: 1 1 120px</code> lets each box grow and wrap onto a new line when space runs out.</li>
+          <li><strong>Grid:</strong> <code>repeat(4, 1fr)</code> makes four equal columns. <code>grid-column: span 2</code> makes box B take two of them.</li>
+          <li><strong>Media query:</strong> below 600px the grid changes to two columns, so the layout is responsive.</li>
+          <li><strong>Transition:</strong> <code>transition</code> animates the colour and the lift on <code>:hover</code>.</li>
+        </ul>
+      </section>
+
+      <div class="note" data-reveal>
+        This whole portfolio uses the same ideas: CSS custom properties for the colour tokens, Grid and Flexbox for the page and card layouts, and media queries that adapt the navigation bar and grids for tablets and phones.
+      </div>
+
+      <section class="code-window" data-reveal aria-label="CSS transition and media query snippet">
+        <div class="code-bar">
+          <span>responsive-grid.css</span>
+          <button class="copy-btn" type="button">Copy</button>
+        </div>
+        <pre><code>.box:hover { transform: translateY(-4px); }
+@media (max-width: 600px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}</code></pre>
+      </section>
+
+      <nav class="page-pager" aria-label="Module navigation">
+        <a class="glass-card glass-card--interactive pager-link" href="html.html">
+          <span class="pager-dir">&larr; Previous</span>
+          <span class="pager-title">HTML Semantics &amp; Forms</span>
+        </a>
+        <a class="glass-card glass-card--interactive pager-link pager-link--next" href="bootstrap.html">
+          <span class="pager-dir">Next &rarr;</span>
+          <span class="pager-title">Bootstrap 5 Framework</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-meta">BSc IT, University of Sunderland. CET 140 Specialist Project ePortfolio — M Aayuska Shrestha.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

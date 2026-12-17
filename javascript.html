@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript | M Aayuska Shrestha ePortfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--teal" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--amber" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">
+          <span class="brand-name">M Aayuska Shrestha</span>
+          <span class="brand-role">Junior full stack developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html" aria-current="page">JavaScript</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-pill-tag" href="index.html#modules">
+          <span class="status-dot" aria-hidden="true"></span>
+          All Modules
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile portfolio sections">
+      <a href="index.html">Home <span>00</span></a>
+      <a href="fullstack.html">Full stack development <span>01</span></a>
+      <a href="html.html">HTML <span>02</span></a>
+      <a href="css.html">CSS <span>03</span></a>
+      <a href="bootstrap.html">Bootstrap <span>04</span></a>
+      <a href="javascript.html" aria-current="page">JavaScript <span>05</span></a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <header class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>JavaScript</span>
+          </nav>
+          <div class="page-hero-top">
+            <span class="module-badge">Module 05 // DOM, Events &amp; State</span>
+          </div>
+          <h1>JavaScript</h1>
+          <p class="lead">
+            JavaScript makes pages interactive. This to-do list shows the core skills: selecting elements, handling events, changing the DOM, using arrays and functions, and saving data in the browser.
+          </p>
+        </div>
+
+        <aside class="hero-specs" aria-label="Module concepts">
+          <span class="hero-specs-title">Key Concepts</span>
+          <ul>
+            <li>Array Single Source of Truth</li>
+            <li>Safe DOM <code>createElement</code> &amp; <code>textContent</code></li>
+            <li>Event Delegation on <code>#list</code></li>
+            <li><code>localStorage</code> JSON Persistence</li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <div class="container content-stack">
+      <section class="demo" data-reveal aria-labelledby="todo-heading">
+        <div class="demo-header">
+          <h2 id="todo-heading">Working example: to-do list</h2>
+          <span class="demo-tag">localStorage Persisted</span>
+        </div>
+
+        <form id="form" class="inline-form">
+          <label for="task" class="sr-only">New task</label>
+          <input id="task" placeholder="Add a task (e.g. Review Flexbox grid)" autocomplete="off">
+          <button class="btn" type="submit">Add task</button>
+        </form>
+
+        <p id="msg" class="error" role="alert"></p>
+        <ul id="list" class="todo-list"></ul>
+
+        <div class="todo-footer">
+          <p id="count" class="muted"></p>
+          <button class="btn-secondary btn-sm" id="clear" type="button">Remove completed</button>
+        </div>
+      </section>
+
+      <section class="glass-card info-panel" data-reveal>
+        <h2>How the example works</h2>
+        <ul class="feature-list">
+          <li><strong>Data:</strong> tasks live in an array of objects, <code>{text, done}</code>. The array is the single source of truth.</li>
+          <li><strong>Events:</strong> a <code>submit</code> listener adds a task, and one <code>click</code> listener on the list handles every checkbox and delete button (event delegation).</li>
+          <li><strong>Validation:</strong> empty or duplicate tasks show an error message instead of being added.</li>
+          <li><strong>Rendering:</strong> a <code>render()</code> function rebuilds the list from the array with <code>createElement</code> and <code>textContent</code>, which also avoids injecting HTML.</li>
+          <li><strong>Storage:</strong> <code>localStorage</code> with <code>JSON.stringify</code> and <code>JSON.parse</code> keeps the list after a refresh.</li>
+          <li><strong>Array methods:</strong> <code>filter</code> removes completed tasks, and <code>some</code> checks for duplicates.</li>
+        </ul>
+      </section>
+
+      <section class="code-window" data-reveal aria-label="JavaScript render snippet">
+        <div class="code-bar">
+          <span>js/todo.js</span>
+          <button class="copy-btn" type="button">Copy</button>
+        </div>
+        <pre><code>function render() {
+  list.innerHTML = "";
+  tasks.forEach((t, i) =&gt; { /* build li */ });
+  save();
+}</code></pre>
+      </section>
+
+      <nav class="page-pager" aria-label="Module navigation">
+        <a class="glass-card glass-card--interactive pager-link" href="bootstrap.html">
+          <span class="pager-dir">&larr; Previous</span>
+          <span class="pager-title">Bootstrap 5 Framework</span>
+        </a>
+        <a class="glass-card glass-card--interactive pager-link pager-link--next" href="index.html">
+          <span class="pager-dir">Back to start &rarr;</span>
+          <span class="pager-title">Home Overview</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-meta">BSc IT, University of Sunderland. CET 140 Specialist Project ePortfolio — M Aayuska Shrestha.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/todo.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

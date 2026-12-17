@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What is full stack development? | M Aayuska Shrestha ePortfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--teal" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--amber" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">
+          <span class="brand-name">M Aayuska Shrestha</span>
+          <span class="brand-role">Junior full stack developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html" aria-current="page">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-pill-tag" href="index.html#modules">
+          <span class="status-dot" aria-hidden="true"></span>
+          All Modules
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile portfolio sections">
+      <a href="index.html">Home <span>00</span></a>
+      <a href="fullstack.html" aria-current="page">Full stack development <span>01</span></a>
+      <a href="html.html">HTML <span>02</span></a>
+      <a href="css.html">CSS <span>03</span></a>
+      <a href="bootstrap.html">Bootstrap <span>04</span></a>
+      <a href="javascript.html">JavaScript <span>05</span></a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <header class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Full stack development</span>
+          </nav>
+          <div class="page-hero-top">
+            <span class="module-badge">Module 01 // Architecture</span>
+          </div>
+          <h1>What is full stack development?</h1>
+          <p class="lead">
+            A full stack developer works on every layer of a web application: what the user sees, the server that processes requests, and the database that stores data. The word "stack" means the set of technologies stacked on top of each other to make one product.
+          </p>
+        </div>
+
+        <aside class="hero-specs" aria-label="Module concepts">
+          <span class="hero-specs-title">Key Concepts</span>
+          <ul>
+            <li>Client, Server &amp; Database Layers</li>
+            <li>Event Delegation via <code>data-k</code></li>
+            <li>Accessible <code>aria-live</code> Announcements</li>
+            <li>End-to-End HTTP Request Flow</li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <div class="container content-stack">
+      <section class="demo" data-reveal aria-labelledby="layers-heading">
+        <div class="demo-header">
+          <h2 id="layers-heading">The three layers — Interactive diagram</h2>
+          <span class="demo-tag">Click a layer</span>
+        </div>
+
+        <div id="layers" class="stack">
+          <button type="button" class="btn" data-k="f" aria-pressed="false">
+            <span>01. Front end (client)</span>
+            <span class="layer-sub">HTML • CSS • JavaScript</span>
+          </button>
+          <button type="button" class="btn" data-k="b" aria-pressed="false">
+            <span>02. Back end (server)</span>
+            <span class="layer-sub">Node.js • Python • PHP</span>
+          </button>
+          <button type="button" class="btn" data-k="d" aria-pressed="false">
+            <span>03. Database</span>
+            <span class="layer-sub">SQL • Document Stores</span>
+          </button>
+        </div>
+
+        <p id="out" class="out" aria-live="polite"><em>Choose a layer to see what it does.</em></p>
+      </section>
+
+      <section class="glass-card info-panel" data-reveal>
+        <h2>How the example works</h2>
+        <p>
+          Each button has a <code>data-k</code> attribute. One click handler on the container reads that value, looks it up in an object, and writes the matching text into the paragraph. The paragraph uses <code>aria-live</code> so screen readers announce the change.
+        </p>
+      </section>
+
+      <section data-reveal aria-labelledby="flow-heading">
+        <div class="section-header">
+          <span class="section-kicker">Request Lifecycle</span>
+          <h2 id="flow-heading">How a request travels</h2>
+        </div>
+
+        <ol class="pipeline">
+          <li class="glass-card pipeline-step">
+            <span class="pipeline-num">01 // Client</span>
+            <p>The user submits a form in the browser (HTML, CSS, JavaScript).</p>
+          </li>
+          <li class="glass-card pipeline-step">
+            <span class="pipeline-num">02 // Transport</span>
+            <p>The browser sends an HTTP request to the server.</p>
+          </li>
+          <li class="glass-card pipeline-step">
+            <span class="pipeline-num">03 // Server</span>
+            <p>The server code checks the data and queries the database.</p>
+          </li>
+          <li class="glass-card pipeline-step">
+            <span class="pipeline-num">04 // Response</span>
+            <p>The database returns the records, and the server sends back a response, usually HTML or JSON.</p>
+          </li>
+          <li class="glass-card pipeline-step">
+            <span class="pipeline-num">05 // Render</span>
+            <p>The browser renders the response on the page.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="note" data-reveal>
+        <h2 style="font-size: 1.25rem; margin-bottom: 10px;">Where I am now</h2>
+        <p>
+          This module covered the front end: HTML, CSS, Bootstrap and JavaScript. My Python experience is the base for learning a back end next, and my Arduino work taught me to think about inputs, outputs and debugging step by step.
+        </p>
+      </section>
+
+      <nav class="page-pager" aria-label="Module navigation">
+        <a class="glass-card glass-card--interactive pager-link" href="index.html">
+          <span class="pager-dir">&larr; Previous</span>
+          <span class="pager-title">Home Overview</span>
+        </a>
+        <a class="glass-card glass-card--interactive pager-link pager-link--next" href="html.html">
+          <span class="pager-dir">Next &rarr;</span>
+          <span class="pager-title">HTML Semantics &amp; Forms</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-meta">BSc IT, University of Sunderland. CET 140 Specialist Project ePortfolio — M Aayuska Shrestha.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const info = {
+      f: "The front end is everything in the browser: HTML for structure, CSS for style, JavaScript for behaviour. It collects user input and shows results.",
+      b: "The back end runs on a server. It receives requests, applies business rules, checks who the user is, and talks to the database. Common choices are Node.js, Python or PHP.",
+      d: "The database stores data permanently, such as users and orders. It is queried with SQL (MySQL, PostgreSQL) or a document store (MongoDB)."
+    };
+    const layers = document.getElementById("layers");
+    layers.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-k]");
+      if (!btn) return;
+      const k = btn.dataset.k;
+      if (info[k]) {
+        document.getElementById("out").textContent = info[k];
+        layers.querySelectorAll("button[data-k]").forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("is-selected", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
+      }
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

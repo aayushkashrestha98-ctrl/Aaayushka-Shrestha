@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML | M Aayuska Shrestha ePortfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--teal" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--amber" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">
+          <span class="brand-name">M Aayuska Shrestha</span>
+          <span class="brand-role">Junior full stack developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html" aria-current="page">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-pill-tag" href="index.html#modules">
+          <span class="status-dot" aria-hidden="true"></span>
+          All Modules
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile portfolio sections">
+      <a href="index.html">Home <span>00</span></a>
+      <a href="fullstack.html">Full stack development <span>01</span></a>
+      <a href="html.html" aria-current="page">HTML <span>02</span></a>
+      <a href="css.html">CSS <span>03</span></a>
+      <a href="bootstrap.html">Bootstrap <span>04</span></a>
+      <a href="javascript.html">JavaScript <span>05</span></a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <header class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>HTML</span>
+          </nav>
+          <div class="page-hero-top">
+            <span class="module-badge">Module 02 // Structure &amp; Semantics</span>
+          </div>
+          <h1>HTML</h1>
+          <p class="lead">
+            HTML gives a page its structure and meaning. I use semantic elements such as <code>header</code>, <code>main</code>, <code>section</code> and <code>footer</code>, so that browsers, search engines and screen readers understand the page.
+          </p>
+        </div>
+
+        <aside class="hero-specs" aria-label="Module concepts">
+          <span class="hero-specs-title">Key Concepts</span>
+          <ul>
+            <li>Semantic Landmarks &amp; Hierarchy</li>
+            <li>Native HTML5 Form Validation</li>
+            <li><code>fieldset</code> &amp; <code>legend</code> Grouping</li>
+            <li>Accessible Data Tables with <code>scope</code></li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <div class="container content-stack">
+      <section id="contact-demo" class="demo" data-reveal aria-labelledby="form-heading">
+        <div class="demo-header">
+          <h2 id="form-heading">Working example: a contact form with built-in validation</h2>
+          <span class="demo-tag">Native HTML5 Validation</span>
+        </div>
+
+        <div class="html-lab-grid">
+          <form id="f" class="form-grid" action="#">
+            <div class="form-row-2">
+              <div class="field">
+                <label for="n">Name</label>
+                <input id="n" name="name" required minlength="2" placeholder="Enter your name">
+              </div>
+
+              <div class="field">
+                <label for="e">Email</label>
+                <input id="e" type="email" name="email" required placeholder="you@example.com">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="r">Role you are hiring for</label>
+              <select id="r" name="role">
+                <option>Front end</option>
+                <option>Back end</option>
+                <option>Full stack</option>
+              </select>
+            </div>
+
+            <fieldset>
+              <legend>Preferred contact</legend>
+              <label><input type="radio" name="c" value="email" checked> Email</label>
+              <label><input type="radio" name="c" value="phone"> Phone</label>
+            </fieldset>
+
+            <div class="field">
+              <label for="m">Message</label>
+              <textarea id="m" name="message" rows="3" maxlength="200" placeholder="Optional short message (max 200 characters)"></textarea>
+            </div>
+
+            <div>
+              <button class="btn" type="submit">Send message</button>
+            </div>
+
+            <p id="ok" class="form-success" hidden>
+              <strong>Form is valid.</strong> In a real site this would be sent to a server.
+            </p>
+          </form>
+
+          <aside id="validation-inspector" class="inspector-card" aria-label="Live constraint validation state">
+            <h3>Constraint Validation State</h3>
+            <p style="font-size: 0.84rem; margin: 0;">Native browser rules checked automatically via HTML attributes:</p>
+            <ul class="inspector-list">
+              <li class="inspector-item">
+                <span><code>required minlength="2"</code> (Name)</span>
+                <span id="val-name" class="inspector-state">Pending</span>
+              </li>
+              <li class="inspector-item">
+                <span><code>type="email" required</code> (Email)</span>
+                <span id="val-email" class="inspector-state">Pending</span>
+              </li>
+              <li class="inspector-item">
+                <span><code>maxlength="200"</code> (Message)</span>
+                <span id="val-msg" class="inspector-state is-valid">0 / 200</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="demo" data-reveal aria-labelledby="table-heading">
+        <div class="demo-header">
+          <h2 id="table-heading">Working example: a data table</h2>
+          <span class="demo-tag">Accessible Table</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Languages I have used</caption>
+            <thead>
+              <tr>
+                <th scope="col">Language</th>
+                <th scope="col">Used for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Python</strong></td>
+                <td>Scripts and coursework</td>
+              </tr>
+              <tr>
+                <td><strong>C</strong></td>
+                <td>Arduino programs</td>
+              </tr>
+              <tr>
+                <td><strong>JavaScript</strong></td>
+                <td>This portfolio</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="glass-card info-panel" data-reveal>
+        <h2>How the example works</h2>
+        <ul class="feature-list">
+          <li><code>label for</code> is linked to the input <code>id</code>, so clicking the label focuses the field and screen readers read it.</li>
+          <li><code>required</code>, <code>minlength</code> and <code>type="email"</code> make the browser validate input without any JavaScript. Try submitting an empty form.</li>
+          <li><code>fieldset</code> and <code>legend</code> group the radio buttons.</li>
+          <li>The table uses <code>caption</code>, <code>thead</code>, <code>tbody</code> and <code>scope</code> so the data is accessible.</li>
+        </ul>
+      </section>
+
+      <section class="code-window" data-reveal aria-label="Semantic HTML snippet">
+        <div class="code-bar">
+          <span>semantic-layout.html</span>
+          <button class="copy-btn" type="button">Copy</button>
+        </div>
+        <pre><code>&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Title&lt;/h2&gt;
+    &lt;p&gt;Content&lt;/p&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</code></pre>
+      </section>
+
+      <nav class="page-pager" aria-label="Module navigation">
+        <a class="glass-card glass-card--interactive pager-link" href="fullstack.html">
+          <span class="pager-dir">&larr; Previous</span>
+          <span class="pager-title">What is full stack development?</span>
+        </a>
+        <a class="glass-card glass-card--interactive pager-link pager-link--next" href="css.html">
+          <span class="pager-dir">Next &rarr;</span>
+          <span class="pager-title">CSS Variables, Flexbox &amp; Grid</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-meta">BSc IT, University of Sunderland. CET 140 Specialist Project ePortfolio — M Aayuska Shrestha.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("f").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("ok").hidden = false;
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | M Aayuska Shrestha — CET 140 ePortfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-ambient" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--teal" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--amber" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">
+          <span class="brand-name">M Aayuska Shrestha</span>
+          <span class="brand-role">Junior full stack developer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-pill-tag" href="html.html#contact-demo">
+          <span class="status-dot" aria-hidden="true"></span>
+          CET 140 Labs
+        </a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-nav" class="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile portfolio sections">
+      <a href="index.html" aria-current="page">Home <span>00</span></a>
+      <a href="fullstack.html">Full stack development <span>01</span></a>
+      <a href="html.html">HTML <span>02</span></a>
+      <a href="css.html">CSS <span>03</span></a>
+      <a href="bootstrap.html">Bootstrap <span>04</span></a>
+      <a href="javascript.html">JavaScript <span>05</span></a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <div class="section-subnav-wrap">
+      <nav class="section-subnav" aria-label="On-page sections">
+        <a href="#overview" class="is-active">Overview</a>
+        <a href="#journey">Journey</a>
+        <a href="#skills">Skills</a>
+        <a href="#modules">Modules</a>
+        <a href="#guide">Guide</a>
+      </nav>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="overview" class="hero">
+      <div class="container hero-grid">
+        <div data-reveal>
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            BSc IT • University of Sunderland • CET 140
+          </div>
+          <h1 class="hero-title">
+            Hi, I am Aayuska. I build things that run <span class="text-gradient">in the browser and behind it.</span>
+          </h1>
+          <p class="hero-lead">
+            I am a BSc IT student at the University of Sunderland. I started with Python and C, and I have built hardware projects on Arduino. This portfolio shows what I learned about the front end of the web in the CET 140 module.
+          </p>
+          <p class="hero-subnote">
+            Each section has a working example you can use, and a short explanation of how it works.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn-primary" href="#modules">
+              Explore interactive modules
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn-secondary" href="javascript.html">
+              Try JavaScript To-Do App
+            </a>
+            <a class="btn-ghost-link" href="html.html#contact-demo">
+              Test Contact Form &rarr;
+            </a>
+          </div>
+
+          <div class="tech-strip" aria-label="Technologies explored">
+            <span class="tech-badge"><i></i>Python</span>
+            <span class="tech-badge"><i></i>C &amp; Arduino</span>
+            <span class="tech-badge"><i></i>HTML5</span>
+            <span class="tech-badge"><i></i>CSS3 Grid</span>
+            <span class="tech-badge"><i></i>Bootstrap 5</span>
+            <span class="tech-badge"><i></i>JavaScript</span>
+          </div>
+        </div>
+
+        <aside class="profile-card" data-reveal aria-label="Developer profile card">
+          <div class="profile-top">
+            <div class="avatar-frame">
+              <div class="avatar-inner">
+                <svg width="58" height="58" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="avatarGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#2dd4bf"/>
+                      <stop offset="1" stop-color="#38bdf8"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="32" cy="32" r="27" stroke="rgba(45,212,191,0.2)" stroke-dasharray="3 4"/>
+                  <circle cx="32" cy="23" r="9.5" stroke="url(#avatarGrad)" stroke-width="2.4"/>
+                  <path d="M15 51c2.5-9 9.5-13.5 17-13.5S46.5 42 49 51" stroke="url(#avatarGrad)" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M44 13l4 4-4 4M20 13l-4 4 4 4" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <div class="profile-meta">
+              <h2>M Aayuska Shrestha</h2>
+              <p class="profile-role">Junior full stack developer</p>
+              <p class="profile-uni">BSc IT • University of Sunderland</p>
+            </div>
+          </div>
+
+          <div class="profile-terminal" aria-label="Developer stack summary">
+            <div class="term-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <small>portfolio.config.js</small>
+            </div>
+            <code><span class="tok-k">const</span> <span class="tok-v">aayuska</span> = {<br>
+&nbsp;&nbsp;module: <span class="tok-s">"CET 140 Specialist Project"</span>,<br>
+&nbsp;&nbsp;foundations: [<span class="tok-s">"Python"</span>, <span class="tok-s">"C"</span>, <span class="tok-s">"Arduino"</span>],<br>
+&nbsp;&nbsp;frontend: [<span class="tok-s">"HTML5"</span>, <span class="tok-s">"CSS3"</span>, <span class="tok-s">"Bootstrap"</span>, <span class="tok-s">"JS"</span>],<br>
+&nbsp;&nbsp;goal: <span class="tok-s">"Full stack engineering"</span><br>
+};</code>
+          </div>
+
+          <div class="profile-stats">
+            <div class="stat-box">
+              <span class="stat-val">5</span>
+              <span class="stat-lbl">Interactive Labs</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val">3</span>
+              <span class="stat-lbl">Stack Layers</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val">100%</span>
+              <span class="stat-lbl">Offline Core</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ACADEMIC & TECHNICAL JOURNEY TIMELINE -->
+    <section id="journey" class="section section--glow">
+      <div class="container journey-split">
+        <div class="journey-aside" data-reveal>
+          <span class="section-kicker">01 // Academic &amp; Engineering Path</span>
+          <h2>From low-level hardware to interactive web interfaces</h2>
+          <p>
+            How my background in programming logic and Arduino hardware shaped the way I approach front-end and full stack web development.
+          </p>
+
+          <div class="journey-highlights">
+            <div class="journey-chip">
+              <span>Degree Programme</span>
+              <strong>BSc IT</strong>
+            </div>
+            <div class="journey-chip">
+              <span>Institution</span>
+              <strong>University of Sunderland</strong>
+            </div>
+            <div class="journey-chip">
+              <span>Portfolio Module</span>
+              <strong>CET 140</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="glass-card timeline-item" data-reveal>
+            <span class="timeline-meta">Phase 01 • Core Programming</span>
+            <h3>Python &amp; C Foundations</h3>
+            <p>Started my coding journey writing scripts and coursework in Python and structured programs in C—building a strong grasp of control flow, functions, and data handling.</p>
+          </article>
+
+          <article class="glass-card timeline-item" data-reveal>
+            <span class="timeline-meta">Phase 02 • Embedded Systems</span>
+            <h3>Arduino Hardware Projects</h3>
+            <p>Built hands-on hardware projects on Arduino in C. Working with physical sensors and actuators taught me to think clearly about inputs, outputs, and step-by-step debugging.</p>
+          </article>
+
+          <article class="glass-card timeline-item" data-reveal>
+            <span class="timeline-meta">Phase 03 • University of Sunderland • CET 140</span>
+            <h3>Front-End Web Engineering</h3>
+            <p>Focused on the browser layer in the CET 140 module: semantic HTML5 structure, responsive CSS variables/Flexbox/Grid, Bootstrap components, and dynamic DOM manipulation with JavaScript.</p>
+          </article>
+
+          <article class="glass-card timeline-item" data-reveal>
+            <span class="timeline-meta">Phase 04 • Next Horizon</span>
+            <h3>Full Stack Integration</h3>
+            <p>Using my Python foundation as the bridge toward server-side development, APIs, and persistent databases to connect front-end experiences with back-end logic.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & STACK PROFICIENCY -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-kicker">02 // Technical Capabilities</span>
+          <h2>Tools &amp; languages covered across coursework</h2>
+          <p>A breakdown of the front-end technologies demonstrated in this ePortfolio alongside my foundational programming experience.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-panel" data-reveal>
+            <h3>Front-End Web Stack (CET 140)</h3>
+
+            <div class="skill-row">
+              <div class="skill-head">
+                <span>Semantic HTML5 &amp; Accessibility</span>
+                <span>Forms, Tables, ARIA</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 92%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-head">
+                <span>CSS3 (Variables, Flexbox, Grid)</span>
+                <span>Responsive Layouts</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-head">
+                <span>JavaScript (DOM, Events, Storage)</span>
+                <span>Interactive Apps</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 84%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-head">
+                <span>Bootstrap 5 Framework</span>
+                <span>Grid, Navbar, Modals</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 82%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card skill-panel" data-reveal>
+            <h3>Programming &amp; Systems Background</h3>
+
+            <div class="skill-row">
+              <div class="skill-head">
+                <span>Python</span>
+                <span>Scripts &amp; Coursework</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 86%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-head">
+                <span>C Programming</span>
+                <span>Procedural Logic</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-head">
+                <span>Arduino Hardware Prototyping</span>
+                <span>I/O &amp; Debugging</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 82%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-head">
+                <span>Full Stack Architecture Concepts</span>
+                <span>Client • Server • DB</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" style="--target-width: 78%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MODULE SHOWCASES -->
+    <section id="modules" class="section section--glow">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-kicker">03 // Portfolio Sections</span>
+          <h2>Five interactive modules, explained &amp; ready to test</h2>
+          <p>Select any section below to use its live working example and inspect how it is engineered under the hood.</p>
+        </div>
+
+        <div class="modules-grid">
+          <article class="glass-card glass-card--interactive module-card module-card--featured" data-reveal>
+            <div>
+              <div class="module-top">
+                <span class="module-icon" aria-hidden="true">01</span>
+                <span class="module-num">Architecture</span>
+              </div>
+              <h3>What is full stack development?</h3>
+              <p>Explore the layers of a web application—front end, back end, and database—and trace how a user request travels from browser to database and back through an interactive layer diagram.</p>
+              <div class="module-tags">
+                <span>Interactive Diagram</span>
+                <span>aria-live</span>
+                <span>Request Lifecycle</span>
+              </div>
+              <a class="module-link" href="fullstack.html">
+                Explore Full Stack module
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="featured-visual" aria-hidden="true">
+              <div class="layer-mini">
+                <span>01. Front end</span>
+                <span>HTML / CSS / JS</span>
+              </div>
+              <div class="layer-mini">
+                <span>02. Back end</span>
+                <span>HTTP &amp; Rules</span>
+              </div>
+              <div class="layer-mini">
+                <span>03. Database</span>
+                <span>SQL / NoSQL</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card glass-card--interactive module-card module-card--cyan" data-reveal>
+            <div>
+              <div class="module-top">
+                <span class="module-icon" aria-hidden="true">&lt;/&gt;</span>
+                <span class="module-num">02 // Structure</span>
+              </div>
+              <h3>HTML</h3>
+              <p>A semantic page featuring a native browser-validated contact form and an accessible data table with captions, scopes, and clean landmark structure.</p>
+              <div class="module-tags">
+                <span>Form Validation</span>
+                <span>Data Table</span>
+                <span>Semantics</span>
+              </div>
+            </div>
+            <a class="module-link" href="html.html">
+              Open HTML lab
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="glass-card glass-card--interactive module-card module-card--indigo" data-reveal>
+            <div>
+              <div class="module-top">
+                <span class="module-icon" aria-hidden="true">{ }</span>
+                <span class="module-num">03 // Layout</span>
+              </div>
+              <h3>CSS</h3>
+              <p>Live demonstrations of CSS custom properties, Flexbox alignment, responsive CSS Grid spanning, smooth hover transitions, and media queries.</p>
+              <div class="module-tags">
+                <span>Variables</span>
+                <span>Flexbox</span>
+                <span>CSS Grid</span>
+              </div>
+            </div>
+            <a class="module-link" href="css.html">
+              Open CSS lab
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="glass-card glass-card--interactive module-card module-card--cyan" data-reveal>
+            <div>
+              <div class="module-top">
+                <span class="module-icon" aria-hidden="true">B5</span>
+                <span class="module-num">04 // Framework</span>
+              </div>
+              <h3>Bootstrap</h3>
+              <p>A responsive layout built from the Bootstrap grid, collapsible navbar, cards, badges, alerts, and a data-attribute modal inside an isolated preview frame.</p>
+              <div class="module-tags">
+                <span>Bootstrap 5.3</span>
+                <span>Responsive Frame</span>
+                <span>Modal</span>
+              </div>
+            </div>
+            <a class="module-link" href="bootstrap.html">
+              Open Bootstrap lab
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+
+          <article class="glass-card glass-card--interactive module-card module-card--amber" data-reveal>
+            <div>
+              <div class="module-top">
+                <span class="module-icon" aria-hidden="true">JS</span>
+                <span class="module-num">05 // Behaviour</span>
+              </div>
+              <h3>JavaScript</h3>
+              <p>A persistent to-do list built with DOM manipulation, event delegation, duplicate validation, array methods, and <code>localStorage</code> state.</p>
+              <div class="module-tags">
+                <span>DOM &amp; Events</span>
+                <span>Array Methods</span>
+                <span>localStorage</span>
+              </div>
+            </div>
+            <a class="module-link" href="javascript.html">
+              Open JavaScript lab
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO VIEW & TECHNICAL NOTES -->
+    <section id="guide" class="section">
+      <div class="container">
+        <div class="glass-card info-panel" data-reveal>
+          <span class="section-kicker">04 // Setup &amp; Portability</span>
+          <h2>How to view this portfolio</h2>
+          <p>
+            Unzip the folder and open <code>index.html</code> in any browser (Chrome, Edge, Firefox, or Safari). An internet connection is needed only for the Bootstrap demo, which loads Bootstrap from a CDN (and optional web fonts). Everything else—including all interactive examples and <code>localStorage</code> persistence—works completely offline.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-meta">BSc IT, University of Sunderland. CET 140 Specialist Project ePortfolio — M Aayuska Shrestha.</p>
+      <div class="footer-links">
+        <a href="fullstack.html">Full stack</a>
+        <a href="html.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="javascript.html">JavaScript</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
